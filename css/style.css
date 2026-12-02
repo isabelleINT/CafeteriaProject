@@ -1,0 +1,154 @@
+/* carregar fontes do projeto */
+@font-face{
+    font-family: "Rubik";
+    src:url("../fonts/fontregular2.ttf");
+    font-weight: normal; /*negrito ou não */
+    font-style: normal;
+    font-display: swap;
+}
+@font-face{
+    font-family: "Dancing";
+    src: url("../fonts/fontregular.ttf");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+*{
+    margin:0; /* Remover todas as margens externas*/
+    padding:0; /* Remover todas as margens internas*/
+    box-sizing: border-box;
+}
+
+header{
+    /* background-color: rgb(250, 253, 209); */
+    /*70% da tela abre a ágina. vh(viewport)*/
+    height: 70vh;
+    text-align: center;
+}
+header video{
+    position: absolute;
+    top:0;
+    left: 0;
+    width: 100vw;
+    height: 90vh;
+    /* movimentar o video para tras dos objetoc, emparelhamento dos objetos html */
+    z-index: -100;
+}
+h1{
+    /*display:exibição none:nenhum*/
+    display: none;
+}
+header img{
+    position: relative;
+    top: 20px;
+    width:150px;
+    height: 150px;
+}
+nav ul{
+    list-style: none;
+    /*Deixar conteudo flexivel*/
+    display: flex;
+    justify-content: center;
+}
+nav ul li{
+    margin-left: 10px;
+    margin-right: 10px;
+    position: relative;
+    top: 20px;
+}
+nav ul li a{
+    font-size: 12pt; /*pt = pontos*/
+    font-family:Verdana;
+    text-decoration: none;
+    color: rgb(228, 224, 173);  
+    transition: ease 1s; /*efeito de transição em 1s */
+}
+/* efeito de passagem de ponteiro de mouse sobre o link */
+nav ul li a:hover{
+    color: rgb(255, 255, 255);
+}
+#slogan{
+    margin-top: 400px;
+}
+#slogan p{
+    font-family: "Dancing";
+    font-size: 26pt;
+    text-align: left;
+    padding-left: 840px;
+    color: rgb(228, 224, 173);
+}
+#slogan h2{
+    font-family: "Rubik";
+    font-size: 26pt;
+    text-transform: uppercase; /*letras maiusculas*/
+    text-align: left;
+    padding-left: 840px;
+    color: rgb(228, 224, 173);
+}
+main{
+    background-color: rgb(245, 245, 225);
+}
+main h3{
+    font-family: verdana;
+    font-size: 20pt;
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    position: relative;
+    top: 15px;
+    color: rgb(117, 67, 9);
+}
+#cardapio-home{
+    display: flex;
+    justify-content: center;
+}
+#cardapio-home div{
+    width:300px;
+    height: 400px;
+    margin: 30px;
+    text-align: center;
+    font-family: courier;
+    color: rgb(117, 67, 9);
+    opacity: 0.8;
+    transition: ease 1s;
+}
+#cardapio-home div:hover{
+    opacity: 1;
+    cursor: pointer;
+    transform: scale(1.1);
+}
+#cardapio-home img{
+    width: 320px;
+    height: 250px;
+}
+footer{
+    background-color: rgb(241, 218, 115);
+}
+#rodape{
+    display: flex;
+    justify-content: center;
+}
+#rodape div{
+    width: 400px;
+    margin:30px;
+}
+#rodape div img{
+    width: 24px;
+    height: 24px;
+}
+#mapa iframe{
+    width: 100%;
+    height: 400px;
+}
+#rodape h3{
+    font-family: courier;
+    font-size: 15pt;
+    margin: 10px;
+}
+#rodape{
+    font-family: courier;
+    font-style: bold;
+    font-size: 12pt;
+    line-height: 25px;
+}
