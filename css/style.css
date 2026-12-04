@@ -30,6 +30,7 @@ header video{
     position: absolute;
     top:0;
     left: 0;
+    margin-top: -20px; /* sobe 20px */
     width: 100vw;
     height: 90vh;
     /* movimentar o video para tras dos objetoc, emparelhamento dos objetos html */
@@ -58,8 +59,8 @@ nav ul li{
     top: 20px;
 }
 nav ul li a{
-    font-size: 12pt; /*pt = pontos*/
-    font-family:Verdana;
+    font-size: 16pt; /*pt = pontos*/
+    font-family:times;
     text-decoration: none;
     color: rgb(228, 224, 173);  
     transition: ease 1s; /*efeito de transição em 1s */
@@ -151,4 +152,362 @@ footer{
     font-style: bold;
     font-size: 12pt;
     line-height: 25px;
+}
+
+/* ------------------------------------- Formatação para a página sobre --------------------------------------- */
+#sobre{
+    background-image: url("../img/fundo12.jpg");
+    background-size: 100%; /*  largura da img de fundo*/
+    background-repeat: no-repeat; /* nao repetir a img de fundo */
+    background-position: 0 -50px;
+    height: 24vh; /* altura do header*/
+}
+nav ul li a{
+    font-size: 16pt; /*pt = pontos*/
+    font-family: times;
+    text-decoration: none;
+    color: rgb(248, 222, 187);  
+    transition: ease 1s; /*efeito de transição em 1s */
+}
+nav ul li a:hover{
+    color: rgb(255, 255, 255);
+}
+#historia{
+    background-color: beige;
+    display: flex; /* coloca as div internas uma ao lado da outra*/
+    padding-top: 50px;
+    justify-content: center;
+    padding-bottom: 50px;
+}
+#historia div{
+    width: 300px;
+    margin: 20px;
+}
+#historia div img{
+    width:100%
+}
+#historia div h4{
+    font-family: "Dancing";
+    font-size: 20px;
+}
+#historia div h2{
+    font-family: "Rubik";
+    font-size: 18pt;
+    margin-top: 10px;
+}
+#historia div h6{
+    font-family: courier;
+    font-size: 7pt;
+    line-height: 10px;
+    margin-top: 10px;
+}
+#historia div h6 p{
+    margin-bottom: 10px ;
+}
+
+body {
+    background-image: url("../img/historia.jpg");
+    background-attachment: fixed /*fixar a img do fundo*/;
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+#nossa{
+    width: 400px;
+    padding: 30px;
+    border: 3px solid beige;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    text-align: center;
+    color: beige;
+}
+#nossa h2{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25pt;
+}
+#nossa h6{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 12pt;
+    line-height: 25px;
+}
+#mvv{
+    display: flex;
+    justify-content: center;
+}
+#mvv div{
+    width: 300px;
+    height: 300px;
+    background-color: rgb(255, 218, 138);
+    padding: 30px;
+    margin:50px;
+    /* aplicar efeito de sombra na di. Comando = box-shadow
+    1 - posição x da sombra
+    2 - posição y da sombra
+    3 - efeito de esfumação
+    4 - cor da sombra  */
+    box-shadow: 0px 0px 5px beige;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 25px;
+}
+#mvv div:nth-child(even){
+    background-color: rgb(247, 226, 182) ;
+}
+#rodape-main{
+    background-color: white;
+    height: 200px;
+    position: absolute;
+    width: 100%;
+    top: 1800px;
+    left: 0;
+    z-index: -100;
+}
+/* --------------------------- Formatação para o cardápio ------------------------------ */
+#cardapio{
+    height: 23vh;
+    background-image: url("../img/fundo76.jpg");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: 0 -100px;
+}
+#main-cardapio{
+    background-color: beige;
+    margin-bottom: 400px;
+    padding: 50px;
+}
+#main-cardapio h3{
+    font-family: "Dancing";
+    font-size: 40pt;
+    text-align: center;
+}
+#main-cardapio h2{
+    font-family: courier;
+    font-size: 30pt;
+    text-align: center;
+    color: rgb(180, 118, 47);
+}
+
+/* -----cafes----- */
+
+#fundo{
+    background-color: rgb(155, 109, 50);
+}
+
+#cafes{
+    background-color: beige;
+    padding: 50px;
+    margin: 400px;
+}
+#cafes h2{
+    font-family: "Dancing";
+    font-size: 40pt;
+    text-align: center;
+    margin-bottom: 50px;
+}
+#cafes #linha{
+    display: flex;
+    width: 90vh;
+    /* alinhar a caixa da linha ao centro */
+    margin-left: auto;
+    margin-right: auto;
+    flex-wrap: wrap;
+}
+#cafes #linha div{
+    width: 30%;
+    background-color: rgb(255, 226, 130);
+    box-shadow: 0px 0px 5px silver;
+    margin: 10px;
+    padding-bottom: 10px;
+}
+#cafes #linha div img{
+    width: 100%;
+    height: 200px;
+}
+#cafes #linha div h3{
+    font-size: 20pt;
+    font-family: "Dancing";
+    font-weight: normal;
+    margin-bottom: 10px;
+    color: rgb(99, 56, 16);
+}
+#cafes #linha div h4{
+    font-family: courier;
+    font-size: 16pt;
+    text-align: center;
+    color:  rgb(99, 56, 16);
+    font-weight: normal;
+}
+
+/* -----lanches----- */
+
+#lanches{
+    background-color: beige;
+    padding: 50px;
+    margin: 400px;
+}
+#lanches h2{
+    font-family: "Dancing";
+    font-size: 40pt;
+    text-align: center;
+    margin-bottom: 50px;
+}
+#lanches #linha{
+    display: flex;
+    width: 90vh;
+    margin-left: auto;
+    margin-right: auto;
+    flex-wrap: wrap;
+}
+#lanches #linha div{
+    width: 30%;
+    background-color: rgb(255, 226, 130);
+    box-shadow: 0px 0px 5px silver;
+    margin: 10px;
+    padding-bottom: 10px;
+}
+#lanches #linha div img{
+    width: 100%;
+    height: 200px;
+}
+#lanches #linha div h3{
+    font-size: 20pt;
+    font-family: "Dancing";
+    font-weight: normal;
+    margin-bottom: 10px;
+    color: rgb(99, 56, 16);
+}
+#lanches #linha div h4{
+    font-family: courier;
+    font-size: 16pt;
+    text-align: center;
+    color:  rgb(99, 56, 16);
+    font-weight: normal;
+}
+
+/*----- doces -----  */
+
+#doces{
+    background-color: beige;
+    padding: 50px;
+    margin: 400px;
+}
+#doces h2{
+    font-family: "Dancing";
+    font-size: 40pt;
+    text-align: center;
+    margin-bottom: 50px;
+}
+#doces #linha{
+    display: flex;
+    width: 90vh;
+    margin-left: auto;
+    margin-right: auto;
+    flex-wrap: wrap;
+}
+#doces #linha div{
+    width: 30%;
+    background-color: rgb(255, 226, 130);
+    box-shadow: 0px 0px 5px silver;
+    margin: 10px;
+    padding-bottom: 10px;
+}
+#doces #linha div img{
+    width: 100%;
+    height: 200px;
+}
+#doces #linha div h3{
+    font-size: 20pt;
+    font-family: "Dancing";
+    font-weight: normal;
+    margin-bottom: 10px;
+    color: rgb(99, 56, 16);
+}
+#doces #linha div h4{
+    font-family: courier;
+    font-size: 16pt;
+    text-align: center;
+    color:  rgb(99, 56, 16);
+    font-weight: normal;
+}
+
+/* ----- bebidas ------ */
+
+#bebidas{
+    background-color: beige;
+    padding: 50px;
+    margin: 400px;
+}
+#bebidas h2{
+    font-family: "Dancing";
+    font-size: 40pt;
+    text-align: center;
+    margin-bottom: 50px;
+}
+#bebidas #linha{
+    display: flex;
+    width: 90vh;
+    margin-left: auto;
+    margin-right: auto;
+    flex-wrap: wrap;
+}
+#bebidas #linha div{
+    width: 30%;
+    background-color: rgb(255, 226, 130);
+    box-shadow: 0px 0px 5px silver;
+    margin: 10px;
+    padding-bottom: 10px;
+}
+#bebidas #linha div img{
+    width: 100%;
+    height: 200px;
+}
+#bebidas #linha div h3{
+    font-size: 20pt;
+    font-family: "Dancing";
+    font-weight: normal;
+    margin-bottom: 10px;
+    color: rgb(99, 56, 16);
+}
+#bebidas #linha div h4{
+    font-family: courier;
+    font-size: 16pt;
+    text-align: center;
+    color:  rgb(99, 56, 16);
+    font-weight: normal;
+}
+
+/* ---------------------------------------------- Formatação para a página Eventos ---------------------------------------------- */
+
+#eventos{
+    height: 23vh;
+    background-image: url("../img/fundo76.jpg");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: 0 -100px;
+}
+
+#main-eventos h3{
+    font-family: "Dancing";
+    font-size: 40pt;
+    color: beige;
+    position: relative;
+    top: 130px;
+    left: 220px;
+}
+
+
+.etiqueta {
+    display: inline-flex;
+    align-items: center;       
+    justify-content: center;    
+    padding: 10px 40px;           
+    background-color: beige;  
+    color: #8a6127;             
+    font-size: 18px;          
+    font-weight: bold;          
+    border-radius: 20px;         
+    line-height: 1;   
+    position: relative;
+    top: 130px;
+    left: 1050px;       
 }
